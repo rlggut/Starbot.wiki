@@ -1,0 +1,1 @@
+More about creation of the game, troubles and solves read [here](https://habrahabr.ru/post/311962/)
